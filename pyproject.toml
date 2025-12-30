@@ -1,0 +1,24 @@
+[project]
+name = "nbpy"
+version = "0.1.0"
+description = "Deterministic notebook<->script converter with optional output context"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "nbpy contributors"}]
+license = {text = "MIT"}
+dependencies = [
+  "nbformat>=5.7",
+  "tqdm>=4.64",
+]
+
+[project.scripts]
+nbpy = "nbpy.cli:main"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
